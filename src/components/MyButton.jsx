@@ -1,9 +1,15 @@
 
 
 export default function MyButton(props) {
-    const { title } = props.language
+    const { title, isActive, description, onClickToggle } = props
     return (
 
-        <button>{title}</button>
+        <>
+            <button
+                onClick={onClickToggle}
+
+            >{title}</button>
+            {isActive ? <div>{description}</div> : ""}
+        </>
     )
 }
