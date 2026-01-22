@@ -1,10 +1,11 @@
 import './App.css'
-import MyMain from './components/MyMain'
+import MyButtonList from './components/MyButtonList'
+
 
 
 function App() {
     return (
-        <MyMain />
+        <MyButtonList />
     )
 }
 
